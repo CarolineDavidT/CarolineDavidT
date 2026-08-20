@@ -25,7 +25,7 @@
 
 ---
 
-##🎯Projects
+## 🎯Projects
 ---
 
 ## 🚀 Featured Projects
