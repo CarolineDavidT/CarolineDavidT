@@ -22,7 +22,6 @@
 ![Maven](https://img.shields.io/badge/Maven-1E40AF?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-075985?style=for-the-badge&logo=sqlite&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit-38BDF8?style=for-the-badge&logo=junit5&logoColor=white)
-![Git](https://img.shields.io/badge/Git-2563EB?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-1E3A8A?style=for-the-badge&logo=github&logoColor=white)
 
 
