@@ -10,17 +10,20 @@
 
 ## 💻 Languages and Tools
 ### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![Java](https://img.shields.io/badge/Java-2563EB?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3B82F6?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0369A1?style=for-the-badge&logo=sqlite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-0EA5E9?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-60A5FA?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Tools
-![JavaFX](https://img.shields.io/badge/JavaFX-2F74A5?style=for-the-badge)
-![FXML](https://img.shields.io/badge/FXML-4F86A8?style=for-the-badge)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-1D4ED8?style=for-the-badge)
+![FXML](https://img.shields.io/badge/FXML-60A5FA?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-1E40AF?style=for-the-badge&logo=apachemaven&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-075985?style=for-the-badge&logo=sqlite&logoColor=white)
+![JUnit](https://img.shields.io/badge/JUnit-38BDF8?style=for-the-badge&logo=junit5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-2563EB?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1E3A8A?style=for-the-badge&logo=github&logoColor=white)
 
 
 ---
@@ -58,7 +61,7 @@ A computer vision project focused on identifying and recognising vehicle licence
 
 **Technologies**
 
-`Python` `Computer Vision` `Image Processing`
+`Python` `OpenCV` `EasyOCR` `Tkinter` `Pillow`
 
 [View Repository →](https://github.com/CarolineDavidT/License-Plate-Recognition)
 
@@ -77,7 +80,7 @@ A Python project developed as part of my programming work.
 
 **Technologies**
 
-`Python`
+`Python` `Tkinter` `SpeechRecognition` `pyttsx3` `Pillow`
 
 [View Repository →](https://github.com/CarolineDavidT/BLUEBUDDY)
 
