@@ -2,7 +2,7 @@
 
 # 👩🏻‍💻 Caroline David
 
-### Computer Science Student |AI
+### Computer Science Student 
 
 </div>
 
